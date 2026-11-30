@@ -1,0 +1,19 @@
+https://store.steampowered.com/
+
+1 - Sim, a página é focada em venda de jogos e aplicativos e consigo saber de cara diversas informações como jogos na promoção, valores e aplicativos adequados ao meu perfil
+
+2 - Sim, todas as páginas dos jogos e as páginas principais possuem o mesmo padrão de design, podendo ser alterado nos perfis pessoais de cada usuário
+
+3 - Vários espaços em branco e com os textos, anúncios, ofertas etc com bons espaçamentos.
+
+4 - Ótimo contraste e não cansa a vista os elementos da página
+
+5 - Consigo entender o que é clicavel - 
+Sim, é bem intuitivo todos os botões e links ou quando é apenas texto
+
+6 - a interface mostra quando alguma coisa acontece 
+- mostra, até mesmo passar o mouse por cima já é identificável as coisas acontecendo, como maior ênfase, crescimento
+dos itens, troca de cores e fundo, entre outras características.
+
+7 - como essa interface se comporta no cell: 
+A página tem uma ótima responsabilidade tanto no aplicativo quanto ao acessar ela no navegador do celular.

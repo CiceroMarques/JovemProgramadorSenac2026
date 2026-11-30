@@ -1,0 +1,17 @@
+Tenho que desenvolver um programa para suprir a necessidade de uma coordenadora no gerenciamento de alocação de salas de aula para professores darem suas aulas.
+Como cada professor contém uma necessidade é necessário saber os recursos que cada sala contém como por exemplo quantidade de computadores, se possuí Datashow, quadro negro, número de lugares,
+entre outros materiais e também fazer o cadastro das salas -> nome, andar, descrição, etc
+Os professores podem fazer a solicitação das reservas das salas a partir da página web do programa, assim como o coordenador será responsável por visualizar e aceitar/recusar todas as solicitações
+das salas para serem confirmadas.
+Os professores podem alterar e acompanhar suas solicitações de reserva e cancelar se necessário.
+No sistema deverá ter um cadastro de usuários para que seja possível o coordenador delegar as confirmações das reservas à outras pessoas.
+O coordenador precisa ter uma visão geral do sistema para saber quais salas de quais andares estão reservadas e acompanhar para não haver choques de horários.
+Os alunos precisam de um "dashboard" para verificarem para quais salas eles deverão ir nos dias das aulas.
+É possível que as salas sejam reservadas por períodos, como por exemplo 3 meses.
+É necessário ter uma tela de Login que separe os coordenadores dos professores.
+
+Preciso desenvolver esse projeto utilizando o HTML e CSS para o Front-End e JavaScript com NodeJs para o Backend, visto que a aplicação estará na web.
+Se julgar necessário, faça com API também para ligar o front e o back do projeto.
+Preciso de um banco de dados que armazene todas as informações acima em tabelas.
+
+Para essa primeira parte, desenvolva apenas a tela de Login, o front end e o back end
